@@ -1,7 +1,5 @@
 <h3>Hey, I'm SK Akram!!!</h3>
 
-<p><img src="https://komarev.com/ghpvc/?username=akramcodez&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="Profile views"></p>
-
 <p>
 I build production software, developer tools, and AI-powered products, and I spend a lot of my time contributing to and maintaining open-source projects.
 </p>
